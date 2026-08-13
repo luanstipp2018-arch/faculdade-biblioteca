@@ -1,10 +1,3 @@
-"""
-e03_biblioteca_luastipp.py
-
-Sistema simples de acervo de biblioteca, controlado por menu no terminal.
-Sem funcoes (def) - tudo dentro do laco while, usando if/elif pra cada opcao.
-"""
-
 acervo = []  # comeca vazio, sem livro fixo no codigo
 
 while True:
